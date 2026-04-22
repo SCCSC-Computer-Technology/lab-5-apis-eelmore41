@@ -1,0 +1,1 @@
+If you see a message saying “No products found,” it usually means the API isn’t running yet. To run everything, please start the API first and leave it running, then start the web app. The web app pulls product data directly from the API. I apologize for any inconvenience, and please let me know if you run into any issues.
